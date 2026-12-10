@@ -16,4 +16,4 @@ Prototipe aplikasi web pendeteksi tautan phishing berbasis Machine Learning untu
    `python train_model.py`
 3. Jalankan server web lokal:
    `python app.py`
-4. Buka alamat `http://127.0.0.1:5000` di peramban.
+4. Buka alamat `http://127.0.0.1:5000` di browser.
